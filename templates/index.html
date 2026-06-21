@@ -1,0 +1,24 @@
+{# Inherits the base layout styling and header configurations from base.html #}
+{% extends "base.html" %}
+{# Sets the page title block to 'Secrets' which displays on the browser tab #}
+{% block title %}Secrets{% endblock %}
+{# Defines the content block to inject page-specific HTML into the base layout #}
+{% block content %}
+{# HTML comment: Using Bootstrap classes for styling here #}
+<!--Using Boostrap classes for styling here-->
+{# Jumbotron layout division component providing a prominent showcase style container #}
+<div class="jumbotron">
+	{# Responsive container wrapper to center and align the inner text content #}
+	<div class="container">
+		{# Main page heading displaying a welcome message #}
+		<h1>Welcome</h1>
+		{# Paragraph text prompting the user to take action #}
+		<p>Are you ready to discover my secret?</p>
+		{# Anchor tag styled as a large Bootstrap primary button, linking dynamically to the login route #}
+		<a class="btn btn-primary btn-lg" href=" {{ url_for('login') }} ">Login</a>
+	{# End of container div #}
+	</div>
+{# End of jumbotron div #}
+</div>
+{# End of page content block #}
+{% endblock %}

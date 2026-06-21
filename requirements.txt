@@ -1,0 +1,10 @@
+# Bootstrap_Flask provides integration of Bootstrap 5 frontend framework within Flask Jinja2 templates
+Bootstrap_Flask==2.2.0
+# Flask is the lightweight WSGI web application framework used to build this web app
+Flask==2.3.2
+# WTForms is a python library for HTML form generation, rendering, and field data validation
+WTForms==3.0.1
+# Flask_WTF provides integration of Flask with WTForms, including automated CSRF protection
+Flask_WTF==1.2.1
+# Werkzeug is a comprehensive WSGI web application utility library used by Flask internally
+Werkzeug==3.0.0

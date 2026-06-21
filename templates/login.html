@@ -1,0 +1,18 @@
+{# Inherits the base layout template styles and metadata tags from base.html #}
+{% extends "base.html" %}
+{# Imports the render_form macro helper from bootstrap-flask to automatically construct Bootstrap forms #}
+{% from 'bootstrap5/form.html' import render_form %}
+{# Sets the browser tab title of this page to 'Login' #}
+{% block title %}Login{% endblock %}
+{# Defines the block containing the page layout contents to replace the base content placeholder #}
+{% block content %}
+    {# Form container wrapper for Bootstrap alignments #}
+    <div class="container">
+    {# Heading indicating the page purpose to the user #}
+    <h1>Login</h1>
+        {# Renders the login_form instance dynamically including all inputs, CSRF tokens, and label styles #}
+        {{ render_form(form) }}
+    {# End of container div #}
+    </div>
+{# End of page content block #}
+{% endblock %}

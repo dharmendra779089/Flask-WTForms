@@ -1,0 +1,18 @@
+{# Inherits the base layout styles and container configuration from base.html #}
+{% extends "base.html" %}
+{# Sets the browser tab title to 'Access Granted' #}
+{% block title %}Access Granted{% endblock %}
+{# Defines the content block to inject success-page content #}
+{% block content %}
+	{# Responsive page container for centering content #}
+	<div class="container">
+		{# Main heading announcing entry approval #}
+		<h1>Top Secret </h1>
+		{# Embedded Rickroll iframe displaying the Rick Astley animation on validation success #}
+		<iframe src="https://giphy.com/embed/Ju7l5y9osyymQ" width="480" height="360" frameBorder="0" class="giphy-embed" allowFullScreen></iframe>
+		{# Caption paragraph link back to the Giphy host site #}
+		<p><a href="https://giphy.com/gifs/rick-astley-Ju7l5y9osyymQ">via GIPHY</a></p>
+	{# End of container div #}
+	</div>
+{# End of page content block #}
+{% endblock %}
